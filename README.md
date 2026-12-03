@@ -1,6 +1,6 @@
 # File Integrity Checker – SHA-256 & SHA-1
 
-A beginner-friendly Python project that calculates cryptographic hashes for files.
+A Python project that calculates cryptographic hashes for files.
 It demonstrates how a small change in a file produces a different hash, which is
 useful when checking whether files have changed.
 
