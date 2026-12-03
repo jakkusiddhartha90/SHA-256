@@ -138,31 +138,9 @@ access, scan, modify, or test another person's files or systems without clear
 permission. This project is a local educational file-integrity demonstration;
 it does not attack systems or bypass security controls.
 
-## GitHub upload
+ ...
 
-Create an empty repository on GitHub, for example `file-integrity-checker`.
-Do not add a README on GitHub if you already have this local README.
 
-Then, from this project folder, run:
-
-```bash
-git init
-git add .
-git status
-git commit -m "Add file integrity checker"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/file-integrity-checker.git
-git push -u origin main
-```
-
-Replace `YOUR-USERNAME` with your GitHub username.
-
-To publish later changes:
-
-```bash
-git add .
-git commit -m "Update file integrity checker"
-git push
 ```
 
 ## Learning outcomes
