@@ -138,10 +138,10 @@ access, scan, modify, or test another person's files or systems without clear
 permission. This project is a local educational file-integrity demonstration;
 it does not attack systems or bypass security controls.
 
- ...
+ 
 
 
-```
+
 
 ## Learning outcomes
 
