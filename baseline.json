@@ -1,0 +1,31 @@
+{
+  "algorithm": "sha256",
+  "created_at": "2026-12-07 13:00:31 UTC",
+  "files": {
+    "file1.txt": {
+      "hash": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+      "size": 5,
+      "mtime": "2026-12-07 13:00:31 UTC"
+    },
+    "file2.txt": {
+      "hash": "185f8db32271fe25f561a6fc938b2e264306ec304eda518007d1764826381969",
+      "size": 5,
+      "mtime": "2026-12-07 13:00:31 UTC"
+    },
+    "file3.txt": {
+      "hash": "93df9019bbeede01bd7ef25531cdf9359f3e319ead10c2e77e14ebe246077f25",
+      "size": 10,
+      "mtime": "2026-12-07 13:00:31 UTC"
+    },
+    "file4.txt": {
+      "hash": "7b12df9e45db10e15036aec9100762ee17450f42a515c021ada03cf41ff05247",
+      "size": 10,
+      "mtime": "2026-12-07 13:00:31 UTC"
+    },
+    "file5.txt": {
+      "hash": "6c32146aeb6bba586309fec4e5abb282bee4c3e32c53b82157ce04fc781dfc5f",
+      "size": 10,
+      "mtime": "2026-12-07 13:00:31 UTC"
+    }
+  }
+}
