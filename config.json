@@ -1,0 +1,14 @@
+{
+  "watch_path": "test_folder",
+  "interval_seconds": 3,
+  "ignore_patterns": [
+    "*.tmp",
+    ".git",
+    ".git/*",
+    "__pycache__/*",
+    "*.pyc",
+    "filewatch.log",
+    "baseline.json",
+    ".filewatch.key"
+  ]
+}

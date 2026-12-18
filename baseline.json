@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "entries": {
+    "README.txt": "dfd34d4d997324f38fad908658e507a0e8b4180c3122c272ff6fb340ffa129e9",
+    "sample.txt": "c6c49212df1a37e8e69ee26f7ca9716efdc1726dd0fecb9fe9c725fc6b4925a7",
+    "nested/example.txt": "7b0776c28c7dff41d5fd83357b193f4931c0795a5e983834363f457f33ee1993"
+  },
+  "hmac_sha256": "57fb4408bf4306a04d42ccbf69bef4926e857cde6f2f89c3f0c3e0edaaea455d"
+}

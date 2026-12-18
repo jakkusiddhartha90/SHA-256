@@ -1,0 +1,19 @@
+2026-12-18 23:37:57,133 | INFO | Created local HMAC key: .filewatch.key
+2026-12-18 23:37:57,138 | INFO | Baseline created with 3 file(s).
+2026-12-18 23:37:57,138 | INFO | Watching: C:\Users\user\Downloads\filewatch-week3-1\filewatch-week3\test_folder | scan interval: 3s
+2026-12-18 23:37:57,138 | INFO | Press Ctrl+C to stop.
+2026-12-18 23:38:00,148 | WARNING | ALERT: New file detected: demo_test.txt
+2026-12-18 23:38:03,161 | WARNING | ALERT: File modified: demo_test.txt
+2026-12-18 23:38:06,168 | WARNING | ALERT: File deleted: demo_test.txt
+2026-12-18 23:39:38,539 | INFO | Loaded baseline with 3 file(s).
+2026-12-18 23:39:38,544 | INFO | Watching: C:\Users\user\Downloads\filewatch-week3-1\filewatch-week3\test_folder | scan interval: 3s
+2026-12-18 23:39:38,546 | INFO | Press Ctrl+C to stop.
+2026-12-18 23:40:14,336 | INFO | Loaded baseline with 3 file(s).
+2026-12-18 23:40:14,338 | INFO | Watching: C:\Users\user\Downloads\filewatch-week3-1\filewatch-week3\test_folder | scan interval: 3s
+2026-12-18 23:40:14,339 | INFO | Press Ctrl+C to stop.
+2026-12-18 23:43:06,247 | INFO | Loaded baseline with 3 file(s).
+2026-12-18 23:43:06,257 | INFO | Watching: C:\Users\user\Downloads\filewatch-week3-1\filewatch-week3\test_folder | scan interval: 3s
+2026-12-18 23:43:26,122 | INFO | Loaded baseline with 3 file(s).
+2026-12-18 23:43:26,310 | INFO | Watching: C:\Users\user\Downloads\filewatch-week3-1\filewatch-week3\test_folder | scan interval: 3s
+2026-12-18 23:44:13,523 | INFO | FileWatch stopped cleanly.
+2026-12-18 23:44:27,414 | INFO | Watching: C:\Users\user\Downloads\filewatch-week3-1\filewatch-week3\test_folder | scan interval: 3s
